@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Body Measurements</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1 class="title">Body Measurements Guide </h1>
+  <div id="content" class="content">
+    <p class="choice" >Choose Male or Female to view measurements</p>
+  </div>
+   <select id="gender">
+  <option value="male">Male</option>
+  <option value="female">Female</option>
+</select>
+  <div class="container">
+  <div class="row">
+    <input type="range" min="40" max="150" value="70" id="weight" oninput="calculate()">
+    <span id="weight-value">70 kg</span>
+  </div>
+  <div class="row" >
+    <input type="range" min="140" max="200" value="170" id="height" oninput="calculate()">
+    <span id="height-value">170 cm</span>
+  </div>
+
+  <p id="ideal-range"></p>
+  <p id="ideal-result"></p>
+</div>
+<footer>
+ <p> © 2025 All rights reserved |<a href="https://www.instagram.com/m.hamam2011?igsh=MWphaG82NG43ZHYxaw==">Made by mih211 </a>  </p>
+</footer>
+
+
+
+
+
+
+
+    <script  src="script.js" ></script>
+</body>
+</html>

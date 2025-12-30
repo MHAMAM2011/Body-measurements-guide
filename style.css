@@ -1,0 +1,132 @@
+*,
+*:Before,
+*:after{
+    padding: 0%;
+    margin: 0%;
+    box-sizing: border-box;
+    scrollbar-width:none;
+    overflow-x:hidden ;
+}
+body {
+  position: relative;
+  min-height: 100vh;
+}
+body{
+    height: 100vh;
+    background: url("pexels-andres-ayrton-6550825.jpg")
+    ;
+    background-size: cover;
+    background-position:center;
+    background-repeat: no-repeat;
+    min-height: -10vh;
+max-width:100% ;
+height: auto;
+}
+
+.container{
+    background-color: snow;
+    padding: 40px 30px;
+width: 60%;
+min-width: 370px;
+position: absolute;
+transform: translate(-50%,-50%);
+top:50% ;
+left: 50%;
+border-radius: 5px;
+font-family: sans-serif;
+box-shadow: 25px 25px 30px rgba(0,0,0,0.15);
+max-width:1000px ;
+}
+.row{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 40px;
+
+}
+.row span{
+    font-weight:600;
+}
+input[type="range"]{
+    width: 70%;
+    height: 3px;
+    -webkit-appearance: none;
+    appearance: none;
+    background-color:#dcdcdc;
+    border-radius: 3px;
+    outline: none;
+}
+input[type="range"]::-webkit-slider-thumb{
+     -webkit-appearance: none;
+    appearance: none;
+    width: 15px;
+    height: 15px;
+    background-color: rgb(0, 0, 0);
+    border-radius: 50%;
+    cursor: pointer;
+}
+#result{
+    font-size: 40px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-align: center;
+    color: rgb(0, 47, 255)000 ;
+    letter-spacing: 1px;
+}
+p{
+    font-size: 20px;
+    text-align: center;
+    letter-spacing: 2px;
+}
+h1{
+text-align: center;
+font-size:40px ;
+margin-top: 35px;
+color: white;
+}
+.buttons {
+    margin:20px 0 ;
+}
+select {
+    padding: 15px 10px;
+    margin: 10px 200px;
+    font-size: 16px;
+    cursor: pointer;
+    text-align: center;
+    align-items: center;
+    width: 120px;
+    padding-right: 00px;
+}
+
+option{
+    margin-top: 30px;
+    font-size: 18px;
+}
+
+footer {
+    position: fixed;
+    bottom: 10px;
+    width: 100%;
+color: black;
+}
+
+footer a {
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+    font-weight: bold;
+    margin: 10px 10px;
+    color: rgb(0, 0, 0);
+    width:55px ;
+    height: 25px;
+}
+.choice{
+    color: white;
+}
+@media (max-width:768px){
+    body{
+        font-size: 16px;
+    }
+    .container{
+        flex-direction: column;
+    }
+}
